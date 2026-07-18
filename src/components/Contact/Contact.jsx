@@ -38,7 +38,7 @@ const Contact = () => {
                   </div>
                 </div>
               </a>
-              <a href="mailto:alvionconsultancygroup@gmail.com?subject=Inquiry%20from%20NexaTech%20Website" className="contact-clickable-wrapper">
+              <a href="mailto:anontechsupport@gmail.com?subject=Inquiry%20from%20AnonTech%20Website" className="contact-clickable-wrapper">
                 <div className="contact-item">
                   <div className="contact-icon-box"><FaEnvelope /></div>
                   <div className="contact-text">
