@@ -24,7 +24,6 @@ const App = () => {
       <Servicesoffering/>
       <SupportPlans/>
       <Testimonial/>
-     
       <Partners/>
       <FAQs/>
       <Contact/>
