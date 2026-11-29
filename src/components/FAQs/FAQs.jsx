@@ -1,4 +1,5 @@
 import './FAQs.css';
+import { FaArrowRight } from 'react-icons/fa';
 
 const questions = [
   {
@@ -30,10 +31,19 @@ const questions = [
 const FAQs = () => (
   <section className="faq-section" id="faqs">
     <div className="faq-container">
-      <header className="faq-header">
-        <span className="overline">// FAQs</span>
-        <h2>Questions? Let’s make it clear.</h2>
-      </header>
+      <div className="faq-intro">
+        <header className="faq-header">
+          <span className="overline">// FAQs</span>
+          <h2>Questions? Let’s make it clear.</h2>
+        </header>
+        <aside className="faq-contact">
+          <h3>Still have a question?</h3>
+          <p>Tell us what you need help with and we’ll point you in the right direction.</p>
+          <a href="#contact">
+            Contact us <FaArrowRight aria-hidden="true" />
+          </a>
+        </aside>
+      </div>
       <div className="faq-list">
         {questions.map(({ question, answer }) => (
           <details className="faq-item" key={question}>

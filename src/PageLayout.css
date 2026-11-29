@@ -119,14 +119,24 @@
 }
 
 .about-wrapper {
-  gap: clamp(24px, 4vw, 56px);
+  display: block;
 }
 
 .vertical-title-container {
-  padding: 24px 8px;
+  display: block;
+  margin-bottom: 12px;
+  padding: 0;
   border: 0;
   border-radius: 0;
-  border-right: 1px solid var(--layout-rule);
+}
+
+.vertical-text {
+  margin: 0;
+  color: #0b65e5;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+  writing-mode: horizontal-tb;
+  transform: none;
 }
 
 .feature-cards-stack {
@@ -260,17 +270,6 @@
   border-color: transparent;
   border-radius: 0;
   background: transparent;
-}
-
-.faq-list {
-  gap: 0;
-  border-top: 1px solid var(--layout-rule);
-}
-
-.faq-item {
-  border: 0;
-  border-bottom: 1px solid var(--layout-rule);
-  border-radius: 0;
 }
 
 .contact-grid {

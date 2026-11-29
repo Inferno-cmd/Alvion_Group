@@ -10,7 +10,6 @@ const About = () => {
         </div>
         <div className="about-content-column">
           <div className="text-header">
-            <span className="overline">WHO WE ARE</span>
             <h2 className="main-headline">Your Trusted Partner in Digital Transformation</h2>
             <p className="description-text">
               AnonTech Solutions is a premier Value-Added Reseller (VAR) dedicated to 
