@@ -61,3 +61,33 @@
     font-size: 0.8rem;
     color: rgba(176, 196, 222, 0.5);
 }
+
+@media (max-width: 992px) {
+    .footer-sitemap {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 36px 24px;
+    }
+
+    .footer-col:not(:last-child) {
+        border-right: 0;
+        padding-right: 0;
+    }
+
+    .footer-col.brand-info {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 560px) {
+    .footer-main {
+        padding-top: 60px;
+    }
+
+    .footer-sitemap {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-col.brand-info {
+        grid-column: auto;
+    }
+}

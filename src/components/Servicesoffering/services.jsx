@@ -1,4 +1,3 @@
-import React from 'react';
 import './ServiceOfferings.css';
 import { FaHdd, FaTools, FaHeadset } from 'react-icons/fa';
 

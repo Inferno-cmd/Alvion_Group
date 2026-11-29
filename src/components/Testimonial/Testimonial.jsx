@@ -1,4 +1,3 @@
-import React, { useState, useRef } from 'react';
 import './Testimonial.css';
 import { FaStar, FaQuoteLeft, FaChevronLeft, FaChevronRight, FaCamera, FaPen, FaTimes } from 'react-icons/fa';
 
@@ -146,7 +145,7 @@ const Testimonial = () => {
 
               <div className="nx-form-header">
                 <h3>Share Your Experience</h3>
-                <p>Your review will immediately populate our live testimonial track above.</p>
+                <p>This review will be added to the testimonial track for this browsing session.</p>
               </div>
               
               <form onSubmit={handleSubmit} className="nx-review-grid-form">
@@ -154,7 +153,7 @@ const Testimonial = () => {
                   <label>Your Feedback *</label>
                   <textarea 
                     rows="4" 
-                    placeholder="How has Alvion Group helped scale or secure your systems architecture?" 
+                    placeholder="How has AnonTech Solutions helped scale or secure your systems architecture?" 
                     value={formData.feedback}
                     onChange={(e) => setFormData({...formData, feedback: e.target.value})}
                     required
@@ -238,3 +237,4 @@ const Testimonial = () => {
 };
 
 export default Testimonial;
+import { useState, useRef } from 'react';

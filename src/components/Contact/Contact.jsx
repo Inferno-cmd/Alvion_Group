@@ -1,19 +1,9 @@
-import React, { useEffect } from 'react';
 import { useForm, ValidationError } from '@formspree/react';
 import './contact.css'; 
 import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 
 const Contact = () => {
   const [state, handleSubmit] = useForm("xjgdwovg");
-
-  useEffect(() => {
-    if (state.succeeded) {
-      const timer = setTimeout(() => {
-        window.location.href = window.location.origin; 
-      }, 1500);
-      return () => clearTimeout(timer);
-    }
-  }, [state.succeeded]);
 
   return (
     <section className="contact-section" id="contact">

@@ -141,6 +141,14 @@ html, body {
   display: none;
 }
 
+.nx-menu-toggle,
+.nx-search-button {
+  border: 0;
+  background: transparent;
+  padding: 4px;
+  color: inherit;
+}
+
 @media screen and (max-width: 900px) {
   .nx-navbar {
     height: 70px;

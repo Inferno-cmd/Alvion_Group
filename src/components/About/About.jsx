@@ -1,4 +1,3 @@
-import React from 'react';
 import './About.css';
 import { FaCheckCircle, FaProjectDiagram, FaSmileBeam } from 'react-icons/fa';
 

@@ -1,4 +1,3 @@
-import React from 'react';
 import './LegalModal.css';
 
 const LegalModal = ({ isOpen, onClose, title, content }) => {

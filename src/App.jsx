@@ -1,4 +1,3 @@
-import React from 'react'
 import Navbar from './components/Navbar/Navbar'
 import Hero from './components/Hero/Hero'
 import OurSolution from './components/Services/Our Solution'
@@ -8,8 +7,8 @@ import Servicesoffering from './components/Servicesoffering/services'
 import Testimonial from './components/Testimonial/Testimonial'
 import Partners from './components/Partners/Partners'
 import Contact from './components/Contact/Contact'
-import LegalModal from './components/Footer/LegalModal'
 import Footer from './components/Footer/Footer'
+import PrivacyPrompt from './components/PrivacyPrompt/PrivacyPrompt'
 
 const App = () => {
   return (
@@ -25,6 +24,7 @@ const App = () => {
       <Partners/>
       <Contact/>
       <Footer/>
+      <PrivacyPrompt/>
     </div>
   )
 } 

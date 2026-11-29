@@ -1,4 +1,3 @@
-import React from 'react';
 import './Team.css';
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6'; 
@@ -20,14 +19,6 @@ const Team = () => {
       linkedin: "https://www.linkedin.com/in/victor-omondi-onyango/",
       github: "https://github.com/VitomsCatena",
       x: "https://x.com/Afrikaan_dream"
-    },
-    {
-      name: "",
-      role: "",
-      bio: "",
-      linkedin: "",
-      github: "",
-      x: ""
     }
   ];
 
@@ -39,7 +30,7 @@ const Team = () => {
           <span className="nx-team-overline">// LEADERSHIP</span>
           <h2 className="nx-team-title">Meet Our Executive Team</h2>
           <p className="nx-team-subtitle">
-            The visionary minds guiding Alvion Group toward building robust, secure, and future-proof digital architectures.
+            The visionary minds guiding AnonTech Solutions toward building robust, secure, and future-proof digital architectures.
           </p>
         </div>
         <div className="nx-team-grid">

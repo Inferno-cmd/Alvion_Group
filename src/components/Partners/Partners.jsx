@@ -1,4 +1,3 @@
-import React from 'react';
 import './Partners.css';
 
 import hpLogo from '../../assets/Hp logo.png';
