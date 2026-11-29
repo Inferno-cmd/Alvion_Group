@@ -1,5 +1,5 @@
 import './Testimonial.css';
-import { FaStar, FaQuoteLeft, FaChevronLeft, FaChevronRight, FaCamera, FaPen, FaTimes } from 'react-icons/fa';
+import { FaStar, FaQuoteLeft, FaCamera, FaPen, FaTimes } from 'react-icons/fa';
 
 const Testimonial = () => {
   const [reviews, setReviews] = useState([
@@ -39,16 +39,6 @@ const Testimonial = () => {
     image: null
   });
 
-  const scrollRef = useRef(null);
-
-  const scroll = (direction) => {
-    if (scrollRef.current) {
-      const { scrollLeft } = scrollRef.current;
-      const scrollTo = direction === 'left' ? scrollLeft - 390 : scrollLeft + 390;
-      scrollRef.current.scrollTo({ left: scrollTo, behavior: 'smooth' });
-    }
-  };
-
   const handleImageChange = (e) => {
     const file = e.target.files[0];
     if (file) {
@@ -83,17 +73,10 @@ const Testimonial = () => {
               <FaPen className="nx-btn-icon" />
               Write a Review
             </button>
-
-            <button className="nx-ctrl-btn" onClick={() => scroll('left')} aria-label="Scroll Left">
-              <FaChevronLeft />
-            </button>
-            <button className="nx-ctrl-btn" onClick={() => scroll('right')} aria-label="Scroll Right">
-              <FaChevronRight />
-            </button>
           </div>
         </div>
 
-        <div className="nx-testimonial-slider-track" ref={scrollRef}>
+        <div className="nx-testimonial-slider-track">
           {reviews.map((profile, index) => {
             const initials = profile.name
               ? profile.name.split(' ').filter(Boolean).map(w => w[0]).join('').toUpperCase()
@@ -104,14 +87,6 @@ const Testimonial = () => {
                 <div className="nx-quote-icon-wrapper">
                   <FaQuoteLeft />
                 </div>
-                
-                <div className="nx-stars-row">
-                  {[...Array(Number(profile.rating))].map((_, i) => (
-                    <FaStar key={i} className="nx-star-icon" />
-                  ))}
-                </div>
-
-                <p className="nx-customer-feedback">"{profile.feedback}"</p>
 
                 <div className="nx-customer-profile-footer">
                   <div className="nx-customer-avatar">
@@ -121,7 +96,7 @@ const Testimonial = () => {
                       <span>{initials}</span>
                     )}
                   </div>
-                  
+
                   <div className="nx-customer-meta">
                     <h4 className="nx-customer-name">{profile.name}</h4>
                     <span className="nx-customer-title">
@@ -130,6 +105,14 @@ const Testimonial = () => {
                     </span>
                   </div>
                 </div>
+
+                <div className="nx-stars-row">
+                  {[...Array(Number(profile.rating))].map((_, i) => (
+                    <FaStar key={i} className="nx-star-icon" />
+                  ))}
+                </div>
+
+                <p className="nx-customer-feedback">"{profile.feedback}"</p>
               </div>
             );
           })}
@@ -237,4 +220,4 @@ const Testimonial = () => {
 };
 
 export default Testimonial;
-import { useState, useRef } from 'react';
+import { useState } from 'react';

@@ -25,12 +25,11 @@ const Partners = () => {
     <section className="partners-section">
       <div className="partners-container">
         <div className="partners-intro">
-          <h4 className="partners-overline">// OUR PARTNERS</h4>
-          <h2 className="partners-title">Authorized Hardware Suppliers</h2>
+          <h4 className="partners-overline">// BRANDS & TECHNOLOGIES</h4>
+          <h2 className="partners-title">Brands We Can Work With</h2>
           <p className="partners-text">
-            AnonTech acts as a full-cycle Value-Added Reseller. 
-            We partner with global technology leaders to procure, install, and maintain 
-            enterprise-grade hardware for our clients.
+            We can help you choose from products and technologies by these manufacturers,
+            based on your requirements, compatibility, and availability.
           </p>
         </div>
 
