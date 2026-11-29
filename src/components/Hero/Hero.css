@@ -1,135 +1,243 @@
 .hero-section {
-  width: 100%;
-  height: auto;
-  min-height: 100vh;
-  background: url('../../assets/Hero.png') no-repeat center center/cover;
   position: relative;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  overflow: hidden;
+  padding: 125px 24px 64px;
+  background:
+    radial-gradient(circle at 84% 22%, rgba(11, 101, 229, 0.12), transparent 30%),
+    linear-gradient(145deg, #edf4ff 0%, #f8fbff 52%, #eaf5ff 100%);
 }
 
 .hero-overlay {
+  position: relative;
+  z-index: 1;
   width: 100%;
-  height: auto;
-  min-height: 100vh;
-  background: rgba(8, 22, 49, 0.7); 
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 120px 0 60px 0; 
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: clamp(30px, 5vw, 68px);
+  border: 1px solid rgba(11, 101, 229, 0.1);
+  border-radius: 30px;
+  background: rgba(255, 255, 255, 0.94);
+  box-shadow: 0 24px 70px rgba(13, 35, 77, 0.1);
 }
 
 .hero-content {
-  text-align: center;
-  color: white;
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 40px; 
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
 }
 
-.hero-content h1 {
-  font-size: clamp(2.5rem, 6vw, 4rem);
-  margin-bottom: 20px; 
-  letter-spacing: 1px;
+.hero-copy {
+  max-width: 640px;
 }
 
-.hero-content p {
-  font-size: 1.2rem;
-  margin-bottom: 30px;
-  opacity: 0.9;
+.hero-copy h1 {
+  margin: 0 0 20px;
+  color: #0d234d;
+  font-size: clamp(2.8rem, 4.7vw, 3.8rem);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  line-height: 1.06;
+}
+
+.hero-copy h2 {
+  margin-bottom: 14px;
+  color: #1554a8;
+  font-size: clamp(1.25rem, 2vw, 1.55rem);
+  line-height: 1.4;
+}
+
+.hero-copy > p {
+  max-width: 560px;
+  margin-bottom: 28px;
+  color: #586575;
+  font-size: 1.12rem;
+  line-height: 1.7;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
 }
 
 .hero-btn {
-  background: #a3cf62; 
-  color: #fff;
-  border: none;
-  padding: 18px 35px;
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
   display: inline-flex;
+  min-height: 50px;
   align-items: center;
-  gap: 12px;
-  border-radius: 8px; 
-  transition: 0.3s ease;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 20px;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
 }
 
-.hero-btn:hover {
-  background: #8eb852;
-  transform: translateY(-3px);
+.hero-btn-primary {
+  background: linear-gradient(110deg, #0b65e5, #1689ff);
+  box-shadow: 0 8px 20px rgba(11, 101, 229, 0.22);
+  color: #fff;
 }
 
-.hero-cards-container {
+.hero-btn-primary:hover {
+  box-shadow: 0 12px 25px rgba(11, 101, 229, 0.3);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.hero-btn:focus-visible {
+  outline: 3px solid #0b65e5;
+  outline-offset: 3px;
+}
+
+.hero-visual {
+  position: relative;
+  height: clamp(340px, 37vw, 460px);
+  min-width: 0;
+  border: 1px solid rgba(11, 101, 229, 0.14);
+  border-radius: 26px;
+  background: linear-gradient(145deg, #1689ff, #0d367b);
+  box-shadow: 0 20px 50px rgba(13, 54, 123, 0.18);
+}
+
+.hero-visual-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+.hero-highlights {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  width: 90%;
-  max-width: 1250px;
-  margin: 0 auto;
-  gap: 30px; 
-  z-index: 10;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid #e8eef7;
 }
 
-.hero-card {
-  background: white;
-  padding: 45px 35px;
-  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
-  border-bottom: 5px solid #a3cf62;
-  border-radius: 12px; 
-  transition: transform 0.3s ease;
+.hero-highlight {
   display: flex;
-  flex-direction: column;
-  gap: 10px; 
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e4edf8;
+  border-radius: 14px;
+  background: #fbfdff;
 }
 
-.hero-card:hover {
-  transform: translateY(-10px);
+.hero-highlight-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  place-items: center;
+  border-radius: 12px;
+  background: #edf5ff;
+  color: #0b65e5;
+  font-size: 1.1rem;
 }
 
-.hero-card.dark-card {
-  background: #0d234d; 
-  color: white;
+.hero-highlight-copy {
+  min-width: 0;
 }
 
-.card-tag {
+.hero-highlight-label {
+  color: #0b65e5;
+  font-size: 0.73rem;
   font-weight: 800;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
-  font-size: 0.85rem;
-  letter-spacing: 1.5px;
-  margin-bottom: 10px;
 }
 
-.tag-green { color: #0d234d; }
-.tag-lime { color: #a3cf62; }
-
-.hero-card h3 {
-  font-size: 1.5rem;
-  margin-bottom: 15px;
-  line-height: 1.2;
-}
-
-.hero-card p {
+.hero-highlight h3 {
+  margin: 5px 0 7px;
+  color: #0d234d;
   font-size: 1rem;
-  line-height: 1.7;
-  opacity: 0.8;
+  line-height: 1.3;
 }
 
+.hero-highlight p {
+  color: #68778b;
+  font-size: 0.78rem;
+  line-height: 1.5;
+}
 
-@media screen and (max-width: 950px) {
-  .hero-cards-container {
+@media (max-width: 950px) {
+  .hero-content {
     grid-template-columns: 1fr;
-    width: 85%;
-    margin: 40px auto; 
-    gap: 20px;
-  }
-  
-  .hero-overlay {
-    height: auto;
-    padding-bottom: 80px;
+    gap: 36px;
   }
 
+  .hero-copy {
+    max-width: 720px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .hero-copy > p {
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 640px;
+    height: 420px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 640px) {
   .hero-section {
-    height: auto;
-    min-height: 100vh;
+    padding: 100px 16px 40px;
+  }
+
+  .hero-overlay {
+    padding: 28px 20px;
+    border-radius: 22px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2.35rem, 9vw, 3rem);
+  }
+
+  .hero-copy > p {
+    font-size: 1rem;
+  }
+
+  .hero-visual {
+    height: 320px;
+    border-radius: 20px;
+  }
+
+  .hero-highlights {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 28px;
+    padding-top: 22px;
+  }
+
+  .hero-highlight {
+    padding: 0 2px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-btn {
+    width: 100%;
   }
 }

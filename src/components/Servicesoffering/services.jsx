@@ -1,5 +1,5 @@
 import './ServiceOfferings.css';
-import { FaHdd, FaTools, FaHeadset, FaCloud, FaShieldAlt } from 'react-icons/fa';
+import { FaHdd, FaTools, FaHeadset, FaCloud } from 'react-icons/fa';
 
 const ServiceOfferings = () => {
   const pillars = [

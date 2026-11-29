@@ -32,7 +32,7 @@
 .modal-header {
     background: #f8fafc;
     padding: 25px 40px;
-    border-bottom: 3px solid #a3cf62; 
+    border-bottom: 3px solid #0b65e5; 
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -46,7 +46,7 @@
 }
 
 .modal-subtitle {
-    color: #a3cf62;
+    color: #0b65e5;
     font-size: 0.7rem;
     font-weight: 800;
     letter-spacing: 2px;
@@ -139,7 +139,7 @@
 }
 
 .modal-action-btn:hover {
-    background: #a3cf62;
+    background: #0b65e5;
     color: #0d234d;
 }
 @media (max-width: 640px) {

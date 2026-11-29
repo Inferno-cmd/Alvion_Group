@@ -17,7 +17,7 @@
 }
 
 .contact-info-panel .overline {
-    color: #a3cf62;
+    color: #0b65e5;
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -46,7 +46,7 @@
     width: 50px;
     height: 50px;
     background: #0d234d;
-    color: #a3cf62;
+    color: #0b65e5;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -113,7 +113,7 @@
 }
 
 .form-submit-btn:hover:not(:disabled) {
-    background: #a3cf62;
+    background: #0b65e5;
     color: #0d234d;
     transform: translateY(-2px);
 }

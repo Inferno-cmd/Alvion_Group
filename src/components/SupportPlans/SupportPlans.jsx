@@ -40,7 +40,6 @@ const SupportPlans = () => (
             <ul>
               {plan.items.map((item) => <li key={item}>{item}</li>)}
             </ul>
-            <a href="#contact" className="support-plan-link">Request a quote</a>
           </article>
         ))}
       </div>

@@ -69,7 +69,13 @@ const Navbar = () => {
       <div className="nx-container">
         
         <a href="#hero" className="nx-logo-wrapper" aria-label="AnonTech Solutions home" onClick={closeMenu}>
-          <img src={logo} alt="Anon Tech Logo" className="nx-logo-icon" />
+          <span className="nx-logo-mark" aria-hidden="true">
+            <img src={logo} alt="" className="nx-logo-image" />
+          </span>
+          <span className="nx-logo-wordmark" aria-hidden="true">
+            <span className="nx-logo-name">Anon<span>Tech</span></span>
+            <span className="nx-logo-subtitle">SOLUTIONS</span>
+          </span>
         </a>
 
         {isMenuOpen && <div className="nx-nav-overlay" onClick={closeMenu}></div>}

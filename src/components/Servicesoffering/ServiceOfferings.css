@@ -11,7 +11,7 @@
 }
 
 .services-header .overline {
-    color: #a3cf62;
+    color: #0b65e5;
     font-weight: 700;
     letter-spacing: 2px;
     display: block;
@@ -86,14 +86,14 @@
 }
 
 .sales-pillar::before { background-color: #0d234d; }
-.field-pillar::before { background-color: #a3cf62; }
+.field-pillar::before { background-color: #0b65e5; }
 .tech-pillar::before { background-color: #0d234d; }
-.cloud-pillar::before { background-color: #a3cf62; }
+.cloud-pillar::before { background-color: #0b65e5; }
 
 .sales-pillar .pillar-icon { color: #0d234d; }
-.field-pillar .pillar-icon { color: #a3cf62; }
+.field-pillar .pillar-icon { color: #0b65e5; }
 .tech-pillar .pillar-icon { color: #0d234d; }
-.cloud-pillar .pillar-icon { color: #647d39; }
+.cloud-pillar .pillar-icon { color: #0b4fa8; }
 
 .pillar-list {
     list-style: none;
@@ -119,7 +119,7 @@
 .bullet-square {
     width: 8px;
     height: 8px;
-    background-color: #a3cf62;
+    background-color: #0b65e5;
     flex-shrink: 0;
 }
 @media (max-width: 768px) {

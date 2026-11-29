@@ -20,7 +20,7 @@
 }
 
 .nx-team-overline {
-  color: #a3cf62;
+  color: #0b65e5;
   font-weight: 700;
   letter-spacing: 2px;
   font-size: 0.85rem;
@@ -79,7 +79,7 @@
   width: 90px;
   height: 90px;
   background-color: #0d234d;
-  border: 3px solid #a3cf62;
+  border: 3px solid #0b65e5;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -90,7 +90,7 @@
 }
 
 .nx-team-avatar-circle span {
-  color: #a3cf62;
+  color: #0b65e5;
   font-size: 2.2rem;
   font-weight: 800;
   letter-spacing: 1px;
@@ -105,7 +105,7 @@
 }
 
 .nx-member-role {
-  color: #a3cf62;
+  color: #0b65e5;
   font-weight: 700;
   font-size: 0.85rem;
   text-transform: uppercase;
@@ -145,7 +145,7 @@
 }
 
 .nx-team-socials a:hover {
-  color: #a3cf62;
+  color: #0b65e5;
   transform: scale(1.18);
 }
 

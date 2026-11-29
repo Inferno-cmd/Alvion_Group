@@ -39,7 +39,7 @@
 }
 
 .overline {
-  color: #a3cf62;
+  color: #0b65e5;
   font-weight: 700;
   letter-spacing: 2px;
   font-size: 0.9rem;
@@ -72,12 +72,12 @@
   background: #f4f7fa;
   padding: 20px;
   border-radius: 12px;
-  border-left: 5px solid #a3cf62;
+  border-left: 5px solid #0b65e5;
 }
 
 .mini-icon {
   font-size: 1.5rem;
-  color: #a3cf62;
+  color: #0b65e5;
 }
 
 .feature-mini-card h3 {
@@ -109,7 +109,7 @@
 
 .stat-icon {
   font-size: 2.2rem;
-  color: #a3cf62;
+  color: #0b65e5;
 }
 
 .stat-info h4 {

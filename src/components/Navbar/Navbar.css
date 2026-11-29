@@ -13,13 +13,15 @@ html, body {
   height: 85px;
   z-index: 9999;
   transition: all 0.4s ease;
-  background: transparent;
+  background: linear-gradient(90deg, rgba(5, 22, 52, 0.97), rgba(13, 54, 123, 0.96));
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
   display: flex;
   align-items: center;
 }
 
 .nx-navbar.nx-sticky {
-  background: #0d234d;
+  background: linear-gradient(90deg, #051634, #0d367b);
   height: 75px;
   box-shadow: 0 4px 10px rgba(0,0,0,0.2);
 }
@@ -37,22 +39,51 @@ html, body {
 .nx-logo-wrapper {
   display: flex;
   align-items: center;
+  gap: 9px;
   text-decoration: none;
   height: 100%;
+  flex-shrink: 0;
   cursor: pointer;
 }
 
-/* Made the standalone icon larger for standard view */
-.nx-logo-icon {
-  height: 75px;
-  width: auto;
-  object-fit: contain;
-  transition: all 0.4s ease;
+.nx-logo-mark {
+  display: block;
+  width: 64px;
+  height: 60px;
+  flex-shrink: 0;
+  overflow: hidden;
 }
 
-/* Kept the icon prominent even when scrolling */
-.nx-navbar.nx-sticky .nx-logo-icon {
-  height: 55px; 
+.nx-logo-image {
+  display: block;
+  width: auto;
+  max-width: none;
+  height: 60px;
+}
+
+.nx-logo-wordmark {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  line-height: 1;
+}
+
+.nx-logo-name {
+  color: #fff;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.nx-logo-name span {
+  color: #59b5ff;
+}
+
+.nx-logo-subtitle {
+  color: #d3e2f7;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 2.2px;
 }
 
 .nx-nav-links {
@@ -73,12 +104,12 @@ html, body {
 }
 
 .nx-nav-links a:hover {
-  color: #a3cf62;
+  color: #0b65e5;
 }
 
 .nx-btn {
-  background: #a3cf62;
-  color: #0d234d !important;
+  background: #0b65e5;
+  color: #ffffff !important;
   padding: 10px 22px;
   border-radius: 25px;
   font-weight: 600 !important;
@@ -106,7 +137,7 @@ html, body {
 }
 
 .nx-search-box:focus-within {
-  border-color: #a3cf62;
+  border-color: #0b65e5;
   background: rgba(255, 255, 255, 0.15);
 }
 
@@ -129,7 +160,7 @@ html, body {
 }
 
 .nx-search-icon {
-  color: #a3cf62;
+  color: #0b65e5;
   font-size: 14px;
   margin-left: 8px;
   cursor: pointer;
@@ -158,13 +189,21 @@ html, body {
     height: 65px;
   }
 
-  /* Increased mobile logo visibility */
-  .nx-logo-icon {
-    height: 55px; 
+  .nx-logo-mark {
+    width: 54px;
+    height: 50px;
   }
 
-  .nx-navbar.nx-sticky .nx-logo-icon {
-    height: 45px;
+  .nx-logo-image {
+    height: 50px;
+  }
+
+  .nx-logo-name {
+    font-size: 1rem;
+  }
+
+  .nx-logo-subtitle {
+    font-size: 0.55rem;
   }
 
   .nx-menu-toggle {
@@ -176,7 +215,7 @@ html, body {
   }
 
   .nx-menu-toggle:hover {
-    color: #a3cf62;
+    color: #0b65e5;
   }
 
   .nx-nav-overlay {
@@ -227,7 +266,7 @@ html, body {
     padding: 0 !important;
     margin: 0 !important;
     font-size: 30px;
-    color: #a3cf62;
+    color: #0b65e5;
     cursor: pointer;
     transition: transform 0.3s ease;
     z-index: 10001;

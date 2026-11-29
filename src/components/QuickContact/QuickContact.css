@@ -1,0 +1,42 @@
+.quick-quote-button {
+  position: fixed;
+  z-index: 9997;
+  bottom: 24px;
+  left: 24px;
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px 20px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  background: linear-gradient(120deg, #0b65e5, #1689ff);
+  box-shadow: 0 8px 24px rgba(13, 35, 77, 0.3);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.quick-quote-button:hover {
+  box-shadow: 0 12px 28px rgba(13, 35, 77, 0.38);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.quick-quote-button:focus-visible {
+  outline: 3px solid #0d234d;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .quick-quote-button {
+    bottom: 16px;
+    left: 16px;
+    min-height: 46px;
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}

@@ -17,7 +17,7 @@
 }
 
 .overline {
-    color: #a3cf62; 
+    color: #0b65e5; 
     letter-spacing: 2px;
     font-weight: 700;
     margin-bottom: 10px;
@@ -46,7 +46,7 @@
     background: rgba(255, 255, 255, 0.03); 
     padding: 50px 30px;
     border-radius: 12px;
-    border: 1px solid rgba(163, 207, 98, 0.2);
+    border: 1px solid rgba(11, 101, 229, 0.2);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -56,7 +56,7 @@
 .solution-card:hover {
     transform: translateY(-10px);
     background: rgba(255, 255, 255, 0.07);
-    border-color: #a3cf62;
+    border-color: #0b65e5;
 }
 
 .card-top {
@@ -66,7 +66,7 @@
 .circle-number {
     width: 65px;
     height: 65px;
-    background: #a3cf62;
+    background: #0b65e5;
     color: #0d234d;
     border-radius: 50%;
     display: flex;
@@ -74,13 +74,13 @@
     justify-content: center;
     font-weight: 900;
     font-size: 1.4rem;
-    box-shadow: 0 0 20px rgba(163, 207, 98, 0.2);
+    box-shadow: 0 0 20px rgba(11, 101, 229, 0.2);
 }
 
 .card-title {
     margin-bottom: 15px;
     font-size: 1.4rem;
-    color: #a3cf62;
+    color: #0b65e5;
     font-weight: 700;
     letter-spacing: 1px;
 }
