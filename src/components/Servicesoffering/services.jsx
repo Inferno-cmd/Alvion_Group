@@ -1,11 +1,13 @@
+import { useState } from 'react';
 import './ServiceOfferings.css';
 import { FaHdd, FaTools, FaHeadset, FaCloud } from 'react-icons/fa';
 
 const ServiceOfferings = () => {
+  const [activeCategory, setActiveCategory] = useState(null);
+
   const pillars = [
     { title: "WEB DEVELOPMENT & GRAPHIC DESIGN",
       icon: <FaTools />,
-      className:"Web Support",
       items: [
         "Website Development and Maintenance",
         "Graphic Designs",
@@ -17,7 +19,6 @@ const ServiceOfferings = () => {
     {
       title: "SALES, HARDWARE & FIELD SERVICES",
       icon: <FaHdd />,
-      className: "sales-pillar",
       items: [
         "Desktops, Laptops, Peripherals & Accessories",
         "Networking (Routers / Switches)",
@@ -30,7 +31,6 @@ const ServiceOfferings = () => {
      {
       title: "TECHNICAL SUPPORT",
       icon: <FaHeadset />,
-      className: "tech-pillar",
       items: [
         "OS & Software installation and Troubleshooting",
         "Systems updates and upgrades",
@@ -42,7 +42,6 @@ const ServiceOfferings = () => {
     {
       title: "CLOUD, BACKUP & SECURITY",
       icon: <FaCloud />,
-      className: "cloud-pillar",
       items: [
         "Microsoft 365 and Google Workspace setup",
         "Business email and domain migration",
@@ -53,9 +52,10 @@ const ServiceOfferings = () => {
       ]
     }
   ];
+  const selectedCategory = activeCategory === null ? null : pillars[activeCategory];
 
   return (
-        <section className="services-offerings-section" id="services">
+    <section className="services-offerings-section" id="services">
       <div className="services-header">
         <span className="overline">// PRODUCTS & SERVICES</span>
         <h2 className="main-title">Pillars of Delivery</h2>
@@ -64,23 +64,44 @@ const ServiceOfferings = () => {
         </p>
       </div>
 
-      <div className="pillars-grid">
-        {pillars.map((pillar, index) => (
-          <div key={index} className={`pillar-card ${pillar.className}`}>
-            <div className="pillar-header">
-              <div className="pillar-icon">{pillar.icon}</div>
-              <h3>{pillar.title}</h3>
-            </div>
-            <ul className="pillar-list">
-              {pillar.items.map((item, i) => (
-                <li key={i}>
-                  <span className="bullet-square"></span>
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+      <div className="service-explorer">
+        <div className="service-category-nav" role="group" aria-label="Product and service categories">
+          {pillars.map((pillar, index) => (
+            <button
+              key={pillar.title}
+              type="button"
+              className="service-category-button"
+              aria-expanded={activeCategory === index}
+              aria-controls="service-detail"
+              onClick={() => setActiveCategory((current) => current === index ? null : index)}
+            >
+              <span className="service-category-icon" aria-hidden="true">{pillar.icon}</span>
+              <span className="service-category-title">{pillar.title}</span>
+              <span className="service-category-number" aria-hidden="true">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+            </button>
+          ))}
+        </div>
+
+        <div className="service-detail" id="service-detail" aria-live="polite" hidden={!selectedCategory}>
+          {selectedCategory && (
+            <>
+              <div className="service-detail-heading">
+                <span className="service-detail-icon" aria-hidden="true">{selectedCategory.icon}</span>
+                <h3>{selectedCategory.title}</h3>
+              </div>
+              <ul className="service-detail-list">
+                {selectedCategory.items.map((item) => (
+                  <li key={item}>
+                    <span className="service-item-mark" aria-hidden="true" />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+        </div>
       </div>
     </section>
   );

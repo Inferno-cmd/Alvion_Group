@@ -1,0 +1,421 @@
+:root {
+  --page-gutter: clamp(20px, 4.5vw, 64px);
+  --section-space: clamp(24px, 2.7vw, 36px);
+  --layout-rule: rgba(13, 35, 77, 0.16);
+}
+
+#root,
+#root > div {
+  width: 100%;
+  min-width: 0;
+}
+
+.hero-section {
+  padding-top: 85px;
+  padding-bottom: 12px;
+}
+
+.hero-overlay {
+  padding-right: var(--page-gutter);
+  padding-left: var(--page-gutter);
+}
+
+.hero-content {
+  min-height: clamp(420px, 37vw, 520px);
+}
+
+.hero-highlights {
+  margin-top: 18px;
+  padding-top: 18px;
+}
+
+.solutions-section,
+.about-section,
+.services-offerings-section,
+.support-plans-section,
+.nx-testimonial-section,
+.partners-section,
+.faq-section,
+.contact-section {
+  margin: 0;
+  padding: var(--section-space) var(--page-gutter);
+}
+
+.solutions-container,
+.about-wrapper,
+.support-plans-container,
+.nx-testimonial-section .nx-container,
+.partners-container,
+.faq-container,
+.contact-section .nx-container,
+.footer-main .nx-container {
+  width: 100%;
+  max-width: none;
+}
+
+.nx-testimonial-section .nx-container,
+.contact-section .nx-container,
+.footer-main .nx-container {
+  padding-right: var(--page-gutter);
+  padding-left: var(--page-gutter);
+}
+
+.nx-navbar .nx-container {
+  width: 100%;
+  max-width: none;
+  padding-right: var(--page-gutter);
+  padding-left: var(--page-gutter);
+}
+
+.solutions-header,
+.services-header,
+.partners-intro,
+.support-plans-header {
+  margin-bottom: 32px;
+}
+
+.cards-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--layout-rule);
+  border-bottom: 1px solid var(--layout-rule);
+}
+
+.solution-card {
+  align-items: flex-start;
+  padding: 26px 22px;
+  border: 0;
+  border-right: 1px solid var(--layout-rule);
+  border-radius: 0;
+  background: transparent;
+}
+
+.solution-card:first-child {
+  padding-left: 0;
+}
+
+.solution-card:last-child {
+  border-right: 0;
+}
+
+.solution-card:hover {
+  transform: none;
+  border-color: var(--layout-rule);
+  background: transparent;
+}
+
+.circle-number {
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #58b4ff;
+  font-size: 1rem;
+}
+
+.card-top {
+  margin-bottom: 14px;
+}
+
+.about-wrapper {
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.vertical-title-container {
+  padding: 24px 8px;
+  border: 0;
+  border-radius: 0;
+  border-right: 1px solid var(--layout-rule);
+}
+
+.feature-cards-stack {
+  gap: 0;
+  margin-bottom: 28px;
+}
+
+.feature-mini-card {
+  padding: 18px 0;
+  border: 0;
+  border-bottom: 1px solid var(--layout-rule);
+  border-radius: 0;
+  background: transparent;
+}
+
+.feature-mini-card:first-child {
+  border-top: 1px solid var(--layout-rule);
+}
+
+.horizontal-stats-bar {
+  padding: 22px 0;
+  border-top: 1px solid var(--layout-rule);
+  border-bottom: 1px solid var(--layout-rule);
+  border-radius: 0;
+  background: transparent;
+  color: #0d234d;
+}
+
+.stat-info h4 {
+  color: #0d234d;
+}
+
+.stat-info p {
+  color: #586575;
+}
+
+.stat-divider {
+  background: var(--layout-rule);
+}
+
+.support-plans-grid {
+  gap: 0;
+  border-top: 1px solid var(--layout-rule);
+  border-bottom: 1px solid var(--layout-rule);
+}
+
+.support-plan-card {
+  padding: 28px 26px;
+  border: 0;
+  border-top: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.support-plan-card:first-child {
+  padding-left: 0;
+}
+
+.support-plan-card + .support-plan-card {
+  border-left: 1px solid var(--layout-rule);
+}
+
+.support-plan-icon {
+  display: block;
+  width: auto;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: 0;
+  background: transparent;
+  color: #0b65e5;
+}
+
+.nx-testimonial-header-row {
+  margin-bottom: 28px;
+}
+
+.nx-testimonial-slider-track {
+  gap: 0;
+  padding: 12px 0 24px;
+}
+
+.nx-testimonial-slider-card {
+  flex: 0 0 33.333%;
+  min-width: 33.333%;
+  max-width: 33.333%;
+  padding: 24px;
+  border: 0;
+  border-left: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.nx-testimonial-slider-card:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+
+.nx-customer-feedback {
+  color: #e0e8f4;
+}
+
+.nx-customer-profile-footer {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.nx-customer-name {
+  color: #fff;
+}
+
+.nx-customer-title {
+  color: #d3e2f7;
+}
+
+.partners-section {
+  border-top: 0;
+}
+
+.logo-grid {
+  gap: 24px;
+}
+
+.logo-item {
+  max-width: none;
+  padding: 12px;
+}
+
+.logo-item:hover {
+  transform: none;
+  border-color: transparent;
+  border-radius: 0;
+  background: transparent;
+}
+
+.faq-list {
+  gap: 0;
+  border-top: 1px solid var(--layout-rule);
+}
+
+.faq-item {
+  border: 0;
+  border-bottom: 1px solid var(--layout-rule);
+  border-radius: 0;
+}
+
+.contact-grid {
+  gap: clamp(32px, 5vw, 64px);
+}
+
+.contact-form-panel {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.contact-icon-box {
+  width: 36px;
+  height: 36px;
+  flex: 0 0 36px;
+  border-radius: 0;
+  background: transparent;
+  color: #0b65e5;
+}
+
+.footer-main {
+  padding: var(--section-space) 0 32px;
+}
+
+.footer-sitemap {
+  padding-bottom: 28px;
+}
+
+@media (max-width: 950px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero-content {
+    min-height: 0;
+  }
+
+  .hero-highlights {
+    margin-top: 18px;
+  }
+
+  .solution-card:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .solution-card:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--layout-rule);
+  }
+
+  .solution-card:nth-child(2) {
+    padding-right: 0;
+  }
+
+  .solution-card:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .support-plans-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .support-plan-card,
+  .support-plan-card:first-child {
+    padding: 24px 0;
+  }
+
+  .support-plan-card + .support-plan-card {
+    border-top: 1px solid var(--layout-rule);
+    border-left: 0;
+  }
+
+  .nx-testimonial-slider-card {
+    flex-basis: 70%;
+    min-width: 70%;
+    max-width: 70%;
+  }
+}
+
+@media (max-width: 768px) {
+  .nx-testimonial-slider-card {
+    flex-basis: 86%;
+    min-width: 86%;
+    max-width: 86%;
+    padding: 20px;
+  }
+
+  .nx-testimonial-slider-card:first-child {
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .solutions-section,
+  .about-section,
+  .services-offerings-section,
+  .support-plans-section,
+  .nx-testimonial-section,
+  .partners-section,
+  .faq-section,
+  .contact-section {
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  .hero-section {
+    padding-top: 75px;
+    padding-bottom: 8px;
+  }
+
+  .hero-overlay {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .solution-card,
+  .solution-card:first-child,
+  .solution-card:nth-child(2),
+  .solution-card:nth-child(3) {
+    padding: 22px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--layout-rule);
+  }
+
+  .solution-card:last-child {
+    border-bottom: 0;
+  }
+
+  .horizontal-stats-bar {
+    align-items: flex-start;
+  }
+
+  .partners-intro {
+    margin-bottom: 24px;
+  }
+
+  .nx-testimonial-slider-card {
+    flex-basis: 100%;
+    min-width: 100%;
+    max-width: 100%;
+  }
+}
+
