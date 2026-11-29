@@ -66,6 +66,12 @@
     gap: 20px;
 }
 
+.form-fields-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+
 .form-group {
     display: flex;
     flex-direction: column;
@@ -140,6 +146,16 @@
 @media (max-width: 992px) {
     .contact-grid { 
         grid-template-columns: 1fr; 
+    }
+
+    @media (max-width: 560px) {
+        .contact-form-panel {
+            padding: 28px 20px;
+        }
+
+        .form-fields-row {
+            grid-template-columns: 1fr;
+        }
     }
 }
 .contact-clickable-wrapper {

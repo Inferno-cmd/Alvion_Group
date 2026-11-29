@@ -38,6 +38,8 @@ const Footer = () => {
             <h4>Company</h4>
             <ul>
               <li><a href="#about">About Us</a></li>
+              <li><a href="#support-plans">Managed IT Plans</a></li>
+              <li><a href="#faqs">FAQs</a></li>
               <li><a href="mailto:anontechsupport@gmail.com?subject=Career%20Inquiry">Careers</a></li>
               <li><a href="#contact">Contact Us</a></li>
             </ul>

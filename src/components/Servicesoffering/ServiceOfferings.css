@@ -88,10 +88,12 @@
 .sales-pillar::before { background-color: #0d234d; }
 .field-pillar::before { background-color: #a3cf62; }
 .tech-pillar::before { background-color: #0d234d; }
+.cloud-pillar::before { background-color: #a3cf62; }
 
 .sales-pillar .pillar-icon { color: #0d234d; }
 .field-pillar .pillar-icon { color: #a3cf62; }
 .tech-pillar .pillar-icon { color: #0d234d; }
+.cloud-pillar .pillar-icon { color: #647d39; }
 
 .pillar-list {
     list-style: none;

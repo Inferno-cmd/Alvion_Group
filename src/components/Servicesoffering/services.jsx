@@ -1,5 +1,5 @@
 import './ServiceOfferings.css';
-import { FaHdd, FaTools, FaHeadset } from 'react-icons/fa';
+import { FaHdd, FaTools, FaHeadset, FaCloud, FaShieldAlt } from 'react-icons/fa';
 
 const ServiceOfferings = () => {
   const pillars = [
@@ -37,6 +37,19 @@ const ServiceOfferings = () => {
         "Thermal Cleaning & Servicing",
         "Virus & Malware and system security audit",
         "Remote Helpdesk (MSP)"
+      ]
+    },
+    {
+      title: "CLOUD, BACKUP & SECURITY",
+      icon: <FaCloud />,
+      className: "cloud-pillar",
+      items: [
+        "Microsoft 365 and Google Workspace setup",
+        "Business email and domain migration",
+        "Backup and recovery planning",
+        "Multi-factor authentication setup",
+        "Endpoint and email security options",
+        "Security reviews and recommendations"
       ]
     }
   ];
