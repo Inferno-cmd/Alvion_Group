@@ -1,6 +1,6 @@
 import './About.css';
 import { FaCheckCircle, FaProjectDiagram, FaSmileBeam } from 'react-icons/fa';
-import aboutImage from '../../assets/about-consulting.svg';
+import aboutImage from '../../assets/about-consulting.png';
 
 const About = () => {
   return (
@@ -9,7 +9,7 @@ const About = () => {
         <div className="about-visual">
           <img
             src={aboutImage}
-            alt="Two consultants collaborating on business technology, with digital dashboards on a large screen"
+            alt="Business consultants meeting in a digital technology environment"
             className="about-illustration"
             loading="lazy"
           />
