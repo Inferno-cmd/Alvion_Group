@@ -1,15 +1,23 @@
 import './About.css';
 import { FaCheckCircle, FaProjectDiagram, FaSmileBeam } from 'react-icons/fa';
+import aboutImage from '../../assets/about-consulting.svg';
 
 const About = () => {
   return (
     <section className="about-section" id="about">
       <div className="about-wrapper">
-        <div className="vertical-title-container">
-          <h1 className="vertical-text">ABOUT US</h1>
+        <div className="about-visual">
+          <img
+            src={aboutImage}
+            alt="Two consultants collaborating on business technology, with digital dashboards on a large screen"
+            className="about-illustration"
+            loading="lazy"
+          />
         </div>
+
         <div className="about-content-column">
           <div className="text-header">
+            <span className="about-overline">ABOUT US</span>
             <h2 className="main-headline">Your Trusted Partner in Digital Transformation</h2>
             <p className="description-text">
               AnonTech Solutions is a premier Value-Added Reseller (VAR) dedicated to 
@@ -41,26 +49,25 @@ const About = () => {
               </div>
             </div>
           </div>
+        </div>
 
-          <div className="horizontal-stats-bar">
-            <div className="stat-unit">
-              <FaProjectDiagram className="stat-icon" />
-              <div className="stat-info">
-                <h4>100+</h4>
-                <p>Projects Delivered</p>
-              </div>
+        <div className="horizontal-stats-bar">
+          <div className="stat-unit">
+            <FaProjectDiagram className="stat-icon" />
+            <div className="stat-info">
+              <h4>100+</h4>
+              <p>Projects Delivered</p>
             </div>
-            <div className="stat-divider"></div>
-            <div className="stat-unit">
-              <FaSmileBeam className="stat-icon" />
-              <div className="stat-info">
-                <h4>100%</h4>
-                <p>Client Satisfaction</p>
-              </div>
+          </div>
+          <div className="stat-divider"></div>
+          <div className="stat-unit">
+            <FaSmileBeam className="stat-icon" />
+            <div className="stat-info">
+              <h4>100%</h4>
+              <p>Client Satisfaction</p>
             </div>
           </div>
         </div>
-
       </div>
     </section>
   );

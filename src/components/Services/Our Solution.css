@@ -17,7 +17,7 @@
 }
 
 .overline {
-    color: #0b65e5; 
+    color: #58b4ff;
     letter-spacing: 2px;
     font-weight: 700;
     margin-bottom: 10px;
@@ -80,7 +80,7 @@
 .card-title {
     margin-bottom: 15px;
     font-size: 1.4rem;
-    color: #0b65e5;
+    color: #58b4ff;
     font-weight: 700;
     letter-spacing: 1px;
 }
@@ -88,8 +88,7 @@
 .card-description {
     font-size: 0.95rem;
     line-height: 1.7;
-    color: #e0e0e0;
-    opacity: 0.9;
+    color: #f1f5fb;
 }
 
 @media screen and (max-width: 768px) {

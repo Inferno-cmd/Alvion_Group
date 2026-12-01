@@ -73,7 +73,9 @@ const ServiceOfferings = () => {
               className="service-category-button"
               aria-expanded={activeCategory === index}
               aria-controls="service-detail"
-              onClick={() => setActiveCategory((current) => current === index ? null : index)}
+              onMouseEnter={() => setActiveCategory(index)}
+              onMouseLeave={() => setActiveCategory((current) => current === index ? null : current)}
+              onClick={() => setActiveCategory(index)}
             >
               <span className="service-category-icon" aria-hidden="true">{pillar.icon}</span>
               <span className="service-category-title">{pillar.title}</span>
