@@ -8,7 +8,7 @@ const Social = () => {
     <div className="social-sidebar">
       <a href="tel:+254740746138" className="social-icon phone"><FaPhoneAlt /></a>
       <a
-        href="https://wa.me/254707776399"
+        href="https://wa.me/254740746138"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with AnonTech Solutions on WhatsApp"
