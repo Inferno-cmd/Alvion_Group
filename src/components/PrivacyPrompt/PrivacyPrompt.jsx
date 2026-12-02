@@ -80,7 +80,7 @@ const CookieConsent = () => {
       </div>
       <div className="privacy-prompt-actions">
         <button type="button" className="privacy-button privacy-button-secondary" onClick={() => chooseConsent('rejected')}>
-          Reject optional
+          Reject all
         </button>
         <button type="button" className="privacy-button privacy-button-primary" onClick={() => chooseConsent('accepted')}>
           Accept all
