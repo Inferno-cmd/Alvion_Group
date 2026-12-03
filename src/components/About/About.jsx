@@ -1,76 +1,44 @@
 import './About.css';
-import { FaCheckCircle, FaProjectDiagram, FaSmileBeam } from 'react-icons/fa';
 import aboutImage from '../../assets/about-consulting.png';
 
-const About = () => {
-  return (
-    <section className="about-section" id="about">
-      <div className="about-wrapper">
-        <div className="about-visual">
-          <img
-            src={aboutImage}
-            alt="Business consultants meeting in a digital technology environment"
-            className="about-illustration"
-            loading="lazy"
-          />
-        </div>
+const strengths = [
+  { title: 'Strategic Consulting', text: 'Tailored roadmaps for your unique business needs.' },
+  { title: 'End-to-End Support', text: 'From procurement to dedicated helpdesk assistance.' },
+  { title: 'Security First', text: 'Security considered in every deployment.' }
+];
 
-        <div className="about-content-column">
-          <div className="text-header">
-            <span className="about-overline">ABOUT US</span>
-            <h2 className="main-headline">Your Trusted Partner in Digital Transformation</h2>
-            <p className="description-text">
-              AnonTech Solutions is a premier Value-Added Reseller (VAR) dedicated to 
-              bridging the gap between complex enterprise technology and growing businesses.
-            </p>
-          </div>
-          <div className="feature-cards-stack">
-            <div className="feature-mini-card">
-              <FaCheckCircle className="mini-icon" />
-              <div>
-                <h3>Strategic Consulting</h3>
-                <p>Tailored roadmaps for your unique business needs.</p>
-              </div>
-            </div>
-
-            <div className="feature-mini-card">
-              <FaCheckCircle className="mini-icon" />
-              <div>
-                <h3>End-to-End Support</h3>
-                <p>From procurement to dedicated helpdesk assistance.</p>
-              </div>
-            </div>
-
-            <div className="feature-mini-card">
-              <FaCheckCircle className="mini-icon" />
-              <div>
-                <h3>Security First</h3>
-                <p>Enterprise-grade protection in every deployment.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="horizontal-stats-bar">
-          <div className="stat-unit">
-            <FaProjectDiagram className="stat-icon" />
-            <div className="stat-info">
-              <h4>100+</h4>
-              <p>Projects Delivered</p>
-            </div>
-          </div>
-          <div className="stat-divider"></div>
-          <div className="stat-unit">
-            <FaSmileBeam className="stat-icon" />
-            <div className="stat-info">
-              <h4>100%</h4>
-              <p>Client Satisfaction</p>
-            </div>
-          </div>
-        </div>
+const About = () => (
+  <section className="about-section" id="about">
+    <div className="about-top">
+      <div>
+        <span className="about-overline">ABOUT US</span>
+        <h2>Your Trusted Partner in Digital Transformation</h2>
       </div>
-    </section>
-  );
-};
+      <div className="about-summary">
+        <p>
+          AnonTech Solutions is a Value-Added Reseller (VAR) dedicated to bridging the gap
+          between complex enterprise technology and growing businesses.
+        </p>
+        <a href="#contact">Talk to us</a>
+      </div>
+    </div>
+
+    <img
+      src={aboutImage}
+      alt="Business consultants meeting in a digital technology environment"
+      className="about-banner"
+      loading="lazy"
+    />
+
+    <div className="about-strengths">
+      {strengths.map((item) => (
+        <div className="about-strength" key={item.title}>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+);
 
 export default About;

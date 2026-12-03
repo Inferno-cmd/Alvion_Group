@@ -2,20 +2,38 @@ import { useState } from 'react';
 import './Footer.css';
 import LegalModal from "./LegalModal"; 
 import { 
-  FaLinkedinIn, 
   FaWhatsapp, 
-  FaFacebookF, 
-  FaTimes 
+  FaFacebookF 
 } from 'react-icons/fa'; 
+
+const legalContent = {
+  privacy: (
+    <>
+      <p>When you use our contact form, we collect the details you enter: your name, email address, message and service preferences, plus your company and phone number if you provide them. We use them to respond to your enquiry. The form is processed by Formspree.</p>
+      <p>We use Google Analytics only if you accept analytics cookies. You can change your choice at any time under Cookie settings.</p>
+      <p>To ask for access to, correction of or deletion of your personal information, email anontechsupport@gmail.com.</p>
+    </>
+  ),
+  security: (
+    <>
+      <p>Please do not send passwords, payment card details or other sensitive information through the contact form.</p>
+      <p>To report a security concern about this website, email anontechsupport@gmail.com.</p>
+    </>
+  ),
+  terms: (
+    <>
+      <p>The information on this website is a general description of our services and is not a binding offer.</p>
+      <p>Scope, pricing, service hours and any other terms are agreed with you before work begins.</p>
+    </>
+  )
+};
 
 const Footer = () => {
   const [modalConfig, setModalConfig] = useState({ isOpen: false, title: '', content: null });
 
   const openLegal = (title, type) => (e) => {
     e.preventDefault();
-    const content = type === 'privacy' 
-      ? <p>AnonTech Solutions is committed to protecting your data. We use appropriate safeguards for client communications and personal information.</p>
-      : <p>Engagement with our services is governed by our standard Managed Service Provider (MSP) and hardware procurement agreements.</p>;
+    const content = legalContent[type];
     
     setModalConfig({ isOpen: true, title, content });
   };
@@ -28,10 +46,8 @@ const Footer = () => {
             <h2 className="footer-logo">AnonTech <span>Solutions</span></h2>
             <p className="brand-text">Empowering SMBs with enterprise-grade technology solutions.</p>
             <div className="social-links-row">
-              <a href="https://www.facebook.com/profile.php?id=61590696872045" target="_blank" rel="noreferrer"><FaFacebookF /></a>
-              <a href="https://x.com" target="_blank" rel="noreferrer"><FaTimes /></a>
-              <a href="https://www.linkedin.com/company/alvion-consultancy-group/" target="_blank" rel="noreferrer"><FaLinkedinIn /></a>
-              <a href="https://wa.me/254740746138" target="_blank" rel="noreferrer"><FaWhatsapp /></a>
+              <a href="https://www.facebook.com/profile.php?id=61590696872045" target="_blank" rel="noreferrer" aria-label="Facebook"><FaFacebookF /></a>
+              <a href="https://wa.me/254740746138" target="_blank" rel="noreferrer" aria-label="WhatsApp"><FaWhatsapp /></a>
             </div>
           </div>
           <div className="footer-col">
@@ -49,7 +65,7 @@ const Footer = () => {
             <ul>
               <li><a href="#" onClick={openLegal('Terms of Service', 'terms')}>Terms</a></li>
               <li><a href="#" onClick={openLegal('Privacy Policy', 'privacy')}>Privacy</a></li>
-              <li><a href="#" onClick={openLegal('Privacy and Security', 'privacy')}>Security</a></li>
+              <li><a href="#" onClick={openLegal('Security', 'security')}>Security</a></li>
               <li><a href="#" onClick={(event) => {
                 event.preventDefault();
                 window.dispatchEvent(new Event('open-cookie-settings'));
@@ -59,7 +75,6 @@ const Footer = () => {
           <div className="footer-col">
             <h4>Technical</h4>
             <ul>
-              <li><a href="tel:+254740746138">System Status</a></li>
               <li><a href="mailto:anontechsupport@gmail.com">Support Email</a></li>
               <li><a href="#contact">Contact Support</a></li>
             </ul>

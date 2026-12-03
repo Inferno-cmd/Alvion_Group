@@ -1,7 +1,6 @@
 import './social.css';
 
-import { FaPhoneAlt, FaWhatsapp, FaFacebookF, FaLinkedinIn } from "react-icons/fa";
-import { FaXTwitter } from "react-icons/fa6";
+import { FaPhoneAlt, FaWhatsapp, FaFacebookF } from "react-icons/fa";
 
 const Social = () => {
   return (
@@ -17,8 +16,6 @@ const Social = () => {
         <FaWhatsapp />
       </a>
       <a href="https://www.facebook.com/profile.php?id=61590696872045" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="social-icon facebook"><FaFacebookF /></a>
-      <a href="https://www.linkedin.com/company/alvion-consultancy-group/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="social-icon linkedin"><FaLinkedinIn /></a>
-      <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="X" className="social-icon twitter"><FaXTwitter /></a>
     </div>
   );
 };

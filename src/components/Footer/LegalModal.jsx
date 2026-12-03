@@ -15,7 +15,7 @@ const LegalModal = ({ isOpen, onClose, title, content }) => {
         </div>
         <div className="modal-body">
           <div className="legal-meta">
-            <span><strong>Effective Date:</strong> May 2026</span>
+            <span><strong>Effective Date:</strong> December 2026</span>
             <span><strong>Status:</strong> Active</span>
           </div>
           <div className="legal-rich-text">

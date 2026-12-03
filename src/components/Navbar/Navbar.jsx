@@ -1,12 +1,11 @@
 import { useState, useEffect } from 'react';
 import './Navbar.css';
 import logo from '../../assets/logo.png';
-import { FaBars, FaTimes, FaSearch } from 'react-icons/fa';
+import { FaBars, FaTimes } from 'react-icons/fa';
 
 const Navbar = () => {
   const [isSticky, setIsSticky] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [searchQuery, setSearchQuery] = useState("");
   useEffect(() => {
     const handleScroll = () => {
       setIsSticky(window.scrollY > 50);
@@ -26,44 +25,6 @@ const Navbar = () => {
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
   const closeMenu = () => setIsMenuOpen(false);
-  const submitSearch = () => {
-    const query = searchQuery.toLowerCase().trim();
-    const sectionMap = {
-      home: 'hero',
-      solution: 'solutions',
-      solutions: 'solutions',
-      about: 'about',
-      product: 'services',
-      products: 'services',
-      service: 'services',
-      services: 'services',
-      plans: 'support-plans',
-      'support plans': 'support-plans',
-      faq: 'faqs',
-      faqs: 'faqs',
-      testimonial: 'testimonial',
-      testimonials: 'testimonial',
-      contact: 'contact',
-      feedback: 'contact',
-      email: 'contact'
-    };
-
-    const targetId = sectionMap[query] || query;
-    const element = document.getElementById(targetId);
-
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-      setSearchQuery("");
-      closeMenu();
-    } else {
-      alert("Section not found. Try 'Solutions' or 'Contact'.");
-    }
-  };
-
-  const handleSearch = (event) => {
-    if (event.key === 'Enter') submitSearch();
-  };
-
   return (
     <nav className={`nx-navbar ${isSticky ? 'nx-sticky' : ''}`}>
       <div className="nx-container">
@@ -85,31 +46,17 @@ const Navbar = () => {
             <FaTimes />
           </li>
           
-          <li className="nx-search-item">
-            <div className="nx-search-box">
-              <input 
-                type="text" 
-                placeholder="Search..." 
-                aria-label="Search page"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                onKeyDown={handleSearch}
-              />
-              <button type="button" className="nx-search-button" onClick={submitSearch} aria-label="Search">
-                <FaSearch className="nx-search-icon" />
-              </button>
-            </div>
-          </li>
-          
           <li><a href="#hero" onClick={closeMenu}>Home</a></li>
-          <li><a href="#solutions" onClick={closeMenu}>Our Solution</a></li>
-          <li><a href="#about" onClick={closeMenu}>About us</a></li>
-          <li><a href="#services" onClick={closeMenu}>Products & services</a></li>
-          <li><a href="#testimonial" onClick={closeMenu}>Testimonial</a></li>
+          <li><a href="#solutions" onClick={closeMenu}>Solutions</a></li>
+          <li><a href="#about" onClick={closeMenu}>About</a></li>
+          <li><a href="#services" onClick={closeMenu}>Services</a></li>
+          <li><a href="#testimonial" onClick={closeMenu}>Testimonials</a></li>
           <li className="nx-cta-li">
             <a href="#contact" onClick={closeMenu} className="nx-btn">Contact Us</a>
           </li>
         </ul>
+
+        <a href="#contact" className="nx-btn nx-cta-desktop">Contact Us</a>
 
         <button type="button" className="nx-menu-toggle" onClick={toggleMenu} aria-label="Open menu" aria-expanded={isMenuOpen}>
           <FaBars />

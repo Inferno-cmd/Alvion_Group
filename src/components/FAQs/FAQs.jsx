@@ -1,5 +1,4 @@
 import './FAQs.css';
-import { FaArrowRight } from 'react-icons/fa';
 
 const questions = [
   {
@@ -40,7 +39,7 @@ const FAQs = () => (
           <h3>Still have a question?</h3>
           <p>Tell us what you need help with and we’ll point you in the right direction.</p>
           <a href="#contact">
-            Contact us <FaArrowRight aria-hidden="true" />
+            Contact us
           </a>
         </aside>
       </div>

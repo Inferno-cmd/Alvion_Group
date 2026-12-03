@@ -1,63 +1,55 @@
 import './Hero.css';
-import { FaArrowRight, FaChartLine, FaLightbulb, FaShieldAlt } from 'react-icons/fa';
 import heroImage from '../../assets/consult.png';
 
-const Hero = () => {
-  return (
-    <section className="hero-section" id="hero">
-      <div className="hero-overlay">
-        <div className="hero-content">
-          <div className="hero-copy">
-            <h1>AnonTech Solutions</h1>
-            <h2>Empowering Businesses with Enterprise Technology</h2>
-            <p>
-              Innovative value-oriented tech services for organizations and growing brands.
-            </p>
-            <div className="hero-actions">
-              <a className="hero-btn hero-btn-primary" href="#about">
-                LEARN MORE <FaArrowRight aria-hidden="true" />
-              </a>
-            </div>
-          </div>
+const facts = [
+  { value: '4', label: 'Service areas' },
+  { value: 'Free', label: 'First consultation' },
+  { value: 'Nairobi', label: 'Where we are based' }
+];
 
-          <div className="hero-visual">
-            <img
-              src={heroImage}
-              alt="Digital business tools displayed on a tablet"
-              className="hero-visual-image"
-            />
-          </div>
+const Hero = () => (
+  <section className="hero-section" id="hero">
+    <div className="hero-grid">
+      <div className="hero-copy">
+        <div className="hero-tagline">
+          <span className="hero-pill">IT Solutions</span>
+          <span>Support, hardware and websites</span>
         </div>
+        <h1>
+          Technology <br />That Drives <span>Your Business</span>
+        </h1>
+        <p className="hero-intro">
+          We set up, secure and maintain the technology your organisation relies on,
+          from computers and networks to websites and cloud backup.
+        </p>
+        <div className="hero-actions">
+          <a className="hero-btn hero-btn-primary" href="#contact">Get a Quote</a>
+          <a className="hero-btn hero-btn-secondary" href="#services">View Our Services</a>
+        </div>
+        <dl className="hero-facts">
+          {facts.map((fact) => (
+            <div key={fact.label}>
+              <dt>{fact.value}</dt>
+              <dd>{fact.label}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
 
-        <div className="hero-highlights">
-          <div className="hero-highlight">
-            <span className="hero-highlight-icon"><FaLightbulb aria-hidden="true" /></span>
-            <div className="hero-highlight-copy">
-              <span className="hero-highlight-label">Innovation</span>
-              <h3>We Focus On Digital Transformation</h3>
-              <p>Driving business growth through cutting-edge hardware and software integration.</p>
-            </div>
-          </div>
-          <div className="hero-highlight">
-            <span className="hero-highlight-icon"><FaShieldAlt aria-hidden="true" /></span>
-            <div className="hero-highlight-copy">
-              <span className="hero-highlight-label">Reliability</span>
-              <h3>A Dependable Tech Partner</h3>
-              <p>Ensuring your enterprise systems are always available and highly secure when needed.</p>
-            </div>
-          </div>
-          <div className="hero-highlight">
-            <span className="hero-highlight-icon"><FaChartLine aria-hidden="true" /></span>
-            <div className="hero-highlight-copy">
-              <span className="hero-highlight-label">Efficiency</span>
-              <h3>Optimized IT Operations</h3>
-              <p>Providing robust operational structures to offer seamless and reliable technology services.</p>
-            </div>
-          </div>
+      <div className="hero-visual">
+        <div className="hero-circle" aria-hidden="true" />
+        <img src={heroImage} alt="Digital business tools displayed on a tablet" className="hero-image" />
+        <div className="hero-card hero-card-top">
+          <strong>Managed IT</strong>
+          <span>Maintenance and helpdesk</span>
+        </div>
+        <div className="hero-card hero-card-bottom">
+          <strong>Cloud &amp; Backup</strong>
+          <span>Protect your business data</span>
         </div>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default Hero;

@@ -1,9 +1,14 @@
+import { useEffect, useRef } from 'react';
 import { useForm, ValidationError } from '@formspree/react';
 import './contact.css'; 
-import { FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from 'react-icons/fa';
 
 const Contact = () => {
   const [state, handleSubmit] = useForm("xjgdwovg");
+  const formRef = useRef(null);
+
+  useEffect(() => {
+    if (state.succeeded) formRef.current?.reset();
+  }, [state.succeeded]);
 
   return (
     <section className="contact-section" id="contact">
@@ -21,7 +26,6 @@ const Contact = () => {
             <div className="contact-item-list">
               <a href="tel:+254740746138" className="contact-clickable-wrapper">
                 <div className="contact-item">
-                  <div className="contact-icon-box"><FaPhoneAlt /></div>
                   <div className="contact-text">
                     <h4>CALL US</h4>
                     <p>+254 740 746 138</p>
@@ -30,7 +34,6 @@ const Contact = () => {
               </a>
               <a href="mailto:anontechsupport@gmail.com?subject=Inquiry%20from%20AnonTech%20Website" className="contact-clickable-wrapper">
                 <div className="contact-item">
-                  <div className="contact-icon-box"><FaEnvelope /></div>
                   <div className="contact-text">
                     <h4>EMAIL US</h4>
                     <p>anontechsupport@gmail.com</p>
@@ -44,7 +47,6 @@ const Contact = () => {
                 className="contact-clickable-wrapper"
               >
                 <div className="contact-item">
-                  <div className="contact-icon-box"><FaMapMarkerAlt /></div>
                   <div className="contact-text">
                     <h4>VISIT US</h4>
                     <p>Nairobi, Kenya</p>
@@ -55,7 +57,7 @@ const Contact = () => {
           </div>
 
           <div className="contact-form-panel">
-            <form onSubmit={handleSubmit} className="nx-form">
+            <form ref={formRef} onSubmit={handleSubmit} className="nx-form">
               <div className="form-group">
                 <label htmlFor="name">Full Name</label>
                 <input id="name" type="text" name="name" placeholder="John Doe" required />
@@ -125,6 +127,8 @@ const Contact = () => {
                 <textarea id="message" name="message" placeholder="Tell us about your business, current setup, and what you need..." required></textarea>
                 <ValidationError prefix="Message" field="message" errors={state.errors} />
               </div>
+
+              <ValidationError className="status-msg error" errors={state.errors} />
 
               <button type="submit" className="form-submit-btn" disabled={state.submitting}>
                 {state.submitting ? "Sending..." : "Send Message"}

@@ -1,5 +1,5 @@
 import './Testimonial.css';
-import { FaStar, FaQuoteLeft, FaCamera, FaPen, FaTimes } from 'react-icons/fa';
+import { FaStar, FaTimes } from 'react-icons/fa';
 
 const Testimonial = () => {
   const [reviews, setReviews] = useState([
@@ -70,7 +70,6 @@ const Testimonial = () => {
               className={`nx-trigger-review-btn ${isFormOpen ? 'active' : ''}`}
               onClick={() => setIsFormOpen(true)}
             >
-              <FaPen className="nx-btn-icon" />
               Write a Review
             </button>
           </div>
@@ -84,9 +83,6 @@ const Testimonial = () => {
 
             return (
               <div className="nx-testimonial-slider-card" key={index}>
-                <div className="nx-quote-icon-wrapper">
-                  <FaQuoteLeft />
-                </div>
 
                 <div className="nx-customer-profile-footer">
                   <div className="nx-customer-avatar">
@@ -194,7 +190,6 @@ const Testimonial = () => {
                       onChange={handleImageChange} 
                       className="nx-hidden-file-input"
                     />
-                    <FaCamera className="nx-upload-icon" />
                     {formData.image ? "✓ Photo Attached" : "Upload Profile Photo (Optional)"}
                   </label>
                   {formData.image && (
