@@ -27,14 +27,17 @@ const SupportPlans = () => (
         <p>Start with a one-time request or discuss ongoing support. We’ll confirm scope, service hours, and pricing with you before work begins.</p>
       </header>
 
-      <div className="support-plans-grid">
+      <div className="support-plans-list">
         {plans.map((plan) => (
-          <article className="support-plan-card" key={plan.title}>
-            <h3>{plan.title}</h3>
-            <p>{plan.description}</p>
+          <article className="support-plan-row" key={plan.title}>
+            <div>
+              <h3>{plan.title}</h3>
+              <p>{plan.description}</p>
+            </div>
             <ul>
               {plan.items.map((item) => <li key={item}>{item}</li>)}
             </ul>
+            <a href="#contact" aria-label={`Enquire about ${plan.title}`}>Enquire</a>
           </article>
         ))}
       </div>
