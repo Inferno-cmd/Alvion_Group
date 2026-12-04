@@ -3,76 +3,188 @@
   right: 20px;
   bottom: 20px;
   z-index: 10000;
-}
-
-.care summary {
   display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 10px;
-  width: max-content;
-  margin-left: auto;
-  padding: 14px 22px;
-  border-radius: 30px;
-  background: #0b65e5;
-  box-shadow: 0 10px 26px rgba(13, 35, 77, 0.3);
-  color: #fff;
-  font-weight: 700;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+}
+
+.care button {
+  border: 0;
+  font: inherit;
   cursor: pointer;
-  list-style: none;
 }
 
-.care summary::-webkit-details-marker {
-  display: none;
-}
-
-.care summary:focus-visible,
-.care-panel a:focus-visible {
+.care a:focus-visible,
+.care button:focus-visible {
   outline: 3px solid #58b4ff;
-  outline-offset: 3px;
-}
-
-.care-dot {
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: #fff;
+  outline-offset: 2px;
 }
 
 .care-panel {
-  position: absolute;
-  right: 0;
-  bottom: calc(100% + 12px);
-  display: grid;
-  gap: 8px;
-  width: min(290px, calc(100vw - 40px));
-  padding: 16px;
-  border-radius: 16px;
-  background: #fff;
-  box-shadow: 0 18px 44px rgba(13, 35, 77, 0.24);
-}
-
-.care-panel p {
-  color: #0d234d;
-  font-weight: 700;
-}
-
-.care-panel a {
   display: flex;
   flex-direction: column;
-  padding: 10px 14px;
-  border: 1px solid #d6e5f7;
-  border-radius: 10px;
-  color: #0d234d;
-  overflow-wrap: anywhere;
+  width: min(360px, calc(100vw - 40px));
+  height: min(520px, calc(100vh - 180px));
+  overflow: hidden;
+  border-radius: 20px;
+  background: #f4f7fb;
+  box-shadow: 0 20px 55px rgba(13, 35, 77, 0.28);
 }
 
-.care-panel a:hover {
-  border-color: #0b65e5;
+.care-header {
+  position: relative;
+  flex-shrink: 0;
+  padding: 22px 24px;
+  background: linear-gradient(135deg, #0d234d, #104b9b);
+  color: #fff;
+}
+
+.care-header h2 {
+  margin-top: 4px;
+  font-size: 1.5rem;
+}
+
+.care .care-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: transparent;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.care-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+  padding: 14px;
+}
+
+.care-card {
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 6px 18px rgba(13, 35, 77, 0.08);
+}
+
+.care-card h3 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px 8px;
+  color: #0d234d;
+  font-size: 0.95rem;
+}
+
+.care-card em {
+  padding: 3px 9px;
+  border-radius: 20px;
+  background: #eaf4ff;
+  color: #0b65e5;
+  font-size: 0.7rem;
+  font-style: normal;
+}
+
+.care-card p {
+  padding: 0 16px 12px;
+  color: #586575;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.care-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 16px;
+  border-top: 1px solid #e6edf6;
+  color: #0b65e5;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+.care-row:hover {
   background: #f6f9ff;
 }
 
-.care-panel span {
+.care-row span {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+}
+
+.care-row small {
   color: #586575;
-  font-size: 0.8rem;
+  font-size: 0.76rem;
+}
+
+.care-tabs {
+  display: grid;
+  flex-shrink: 0;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid #e6edf6;
+  background: #fff;
+}
+
+.care .care-tabs button {
+  padding: 14px 0;
+  border-top: 3px solid transparent;
+  background: transparent;
+  color: #586575;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.care .care-tabs button[aria-pressed="true"] {
+  border-top-color: #0b65e5;
+  color: #0b65e5;
+}
+
+.care-whatsapp-line {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.care-label {
+  padding: 10px 16px;
+  border-radius: 30px;
+  background: #fff;
+  box-shadow: 0 8px 22px rgba(13, 35, 77, 0.18);
+  color: #0d234d;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.care-round {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  place-items: center;
+  border-radius: 50%;
+  box-shadow: 0 10px 26px rgba(13, 35, 77, 0.3);
+  color: #fff;
+  font-size: 1.6rem;
+}
+
+.care-whatsapp {
+  background: #25d366;
+}
+
+.care .care-toggle {
+  background: #0b65e5;
+  color: #fff;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 600px) {
+  .care-label {
+    display: none;
+  }
 }
