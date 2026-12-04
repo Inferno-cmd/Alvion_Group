@@ -58,10 +58,18 @@ const Contact = () => {
 
           <div className="contact-main">
             <form ref={formRef} onSubmit={handleSubmit} className="nx-form">
+              <div className="form-fields-row">
               <div className="form-group">
                 <label htmlFor="name">Full Name</label>
                 <input id="name" type="text" name="name" placeholder="John Doe" required />
                 <ValidationError prefix="Name" field="name" errors={state.errors} />
+              </div>
+
+              <div className="form-group">
+                <label htmlFor="email">Email Address</label>
+                <input id="email" type="email" name="email" placeholder="you@company.com" autoComplete="email" required />
+                <ValidationError prefix="Email" field="email" errors={state.errors} />
+              </div>
               </div>
 
               <div className="form-fields-row">
@@ -76,12 +84,6 @@ const Contact = () => {
                   <input id="phone" type="tel" name="phone" placeholder="+254 ..." autoComplete="tel" />
                   <ValidationError prefix="Phone" field="phone" errors={state.errors} />
                 </div>
-              </div>
-
-              <div className="form-group">
-                <label htmlFor="email">Email Address</label>
-                <input id="email" type="email" name="email" placeholder="you@company.com" autoComplete="email" required />
-                <ValidationError prefix="Email" field="email" errors={state.errors} />
               </div>
 
               <div className="form-group">

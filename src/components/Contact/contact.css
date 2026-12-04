@@ -192,3 +192,27 @@
         padding-left: 0;
     }
 }
+
+/* Compact sizing */
+#contact .nx-container { padding-right: 0; padding-left: 0; }
+.contact-section .contact-card { width: 100%; }
+.contact-section .contact-aside,
+.contact-section .contact-main { padding: 28px; }
+.contact-section .contact-title { margin: 8px 0 10px; font-size: 1.7rem; }
+.contact-section .contact-subtext { margin-bottom: 20px; font-size: 0.9rem; line-height: 1.55; }
+.contact-section .contact-item-list { gap: 8px; }
+.contact-section .contact-item { margin: 0; padding: 10px 14px; border-radius: 10px; font-size: 0.9rem; }
+.contact-section .contact-item h4 { margin: 0; font-size: 0.68rem; }
+.contact-section .nx-form { gap: 12px; }
+.contact-section .form-fields-row { gap: 12px; }
+.contact-section .form-group { gap: 4px; }
+.contact-section .form-group label { font-size: 0.8rem; }
+.contact-section .form-group input,
+.contact-section .form-group select { height: 38px; min-height: 0; padding: 0 12px; font-size: 0.88rem; }
+.contact-section .form-group textarea { height: 76px; min-height: 76px; max-height: 76px; padding: 9px 12px; font-size: 0.88rem; }
+.contact-section .form-submit-btn { min-height: 0; padding: 11px; }
+
+@media (max-width: 560px) {
+    .contact-section .contact-aside,
+    .contact-section .contact-main { padding: 20px; }
+}

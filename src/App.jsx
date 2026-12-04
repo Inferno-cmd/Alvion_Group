@@ -9,8 +9,8 @@ import FAQs from './components/FAQs/FAQs'
 import Partners from './components/Partners/Partners'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
+import CustomerCare from './components/CustomerCare/CustomerCare'
 import PrivacyPrompt from './components/PrivacyPrompt/PrivacyPrompt'
-import QuickContact from './components/QuickContact/QuickContact'
 
 const App = () => {
   return (
@@ -27,7 +27,7 @@ const App = () => {
       <Contact/>
       <Footer/>
       <PrivacyPrompt/>
-      <QuickContact/>
+      <CustomerCare/>
     </div>
   )
 } 

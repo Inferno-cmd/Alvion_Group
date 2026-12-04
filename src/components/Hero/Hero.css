@@ -94,31 +94,52 @@
   color: #0b65e5;
 }
 
-.hero-facts {
+.hero-tags {
   display: flex;
   flex-wrap: wrap;
-  margin-top: 40px;
+  gap: 10px;
+  margin-top: 30px;
 }
 
-.hero-facts div {
-  padding: 0 28px;
-  border-left: 1px solid rgba(13, 35, 77, 0.16);
-}
-
-.hero-facts div:first-child {
-  padding-left: 0;
-  border-left: 0;
-}
-
-.hero-facts dt {
+.hero-tags a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 16px;
+  border: 1px solid rgba(21, 84, 168, 0.18);
+  border-radius: 30px;
+  background: #fff;
   color: #0d234d;
-  font-size: 1.45rem;
-  font-weight: 800;
+  font-size: 0.86rem;
+  font-weight: 600;
 }
 
-.hero-facts dd {
-  color: #586575;
-  font-size: 0.82rem;
+.hero-tags a:hover,
+.hero-tags a:focus-visible {
+  border-color: #0b65e5;
+  color: #0b65e5;
+}
+
+.hero-tags .hero-location {
+  border-color: #0d234d;
+  background: #0d234d;
+  color: #fff;
+}
+
+.hero-tags .hero-location:hover,
+.hero-tags .hero-location:focus-visible {
+  border-color: #0b65e5;
+  background: #0b65e5;
+  color: #fff;
+}
+
+/* simple map pin drawn in CSS */
+.hero-pin {
+  width: 10px;
+  height: 10px;
+  border: 3px solid #58b4ff;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
 }
 
 .hero-visual {
@@ -195,19 +216,6 @@
 
   .hero-actions {
     flex-direction: column;
-  }
-
-  .hero-facts {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .hero-facts div {
-    padding: 0 10px;
-  }
-
-  .hero-facts dt {
-    font-size: 1.15rem;
   }
 
   .hero-visual {

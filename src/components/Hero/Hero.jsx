@@ -1,12 +1,6 @@
 import './Hero.css';
 import heroImage from '../../assets/consult.png';
 
-const facts = [
-  { value: '4', label: 'Service areas' },
-  { value: 'Free', label: 'First consultation' },
-  { value: 'Nairobi', label: 'Where we are based' }
-];
-
 const Hero = () => (
   <section className="hero-section" id="hero">
     <div className="hero-grid">
@@ -26,14 +20,19 @@ const Hero = () => (
           <a className="hero-btn hero-btn-primary" href="#contact">Get a Quote</a>
           <a className="hero-btn hero-btn-secondary" href="#services">View Our Services</a>
         </div>
-        <dl className="hero-facts">
-          {facts.map((fact) => (
-            <div key={fact.label}>
-              <dt>{fact.value}</dt>
-              <dd>{fact.label}</dd>
-            </div>
-          ))}
-        </dl>
+        <div className="hero-tags">
+          <a href="#services">4 service areas</a>
+          <a href="#contact">Free first consultation</a>
+          <a
+            className="hero-location"
+            href="https://www.google.com/maps/search/?api=1&query=Nairobi,+Kenya"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span className="hero-pin" aria-hidden="true" />
+            Nairobi, Kenya
+          </a>
+        </div>
       </div>
 
       <div className="hero-visual">

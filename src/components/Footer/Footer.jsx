@@ -40,27 +40,42 @@ const Footer = () => {
 
   return (
     <footer className="footer-main">
-      <div className="nx-container">
-        <div className="footer-sitemap">
-          <div className="footer-col brand-info">
+      <div className="footer-inner">
+        <div className="footer-top">
+          <div>
             <h2 className="footer-logo">AnonTech <span>Solutions</span></h2>
             <p className="brand-text">Empowering SMBs with enterprise-grade technology solutions.</p>
-            <div className="social-links-row">
-              <a href="https://www.facebook.com/profile.php?id=61590696872045" target="_blank" rel="noreferrer" aria-label="Facebook"><FaFacebookF /></a>
-              <a href="https://wa.me/254740746138" target="_blank" rel="noreferrer" aria-label="WhatsApp"><FaWhatsapp /></a>
-            </div>
           </div>
-          <div className="footer-col">
+          <a className="footer-cta" href="#contact">Get a Quote</a>
+        </div>
+
+        <div className="footer-links">
+          <div>
             <h4>Company</h4>
             <ul>
               <li><a href="#about">About Us</a></li>
-              <li><a href="#support-plans">Managed IT Plans</a></li>
               <li><a href="#faqs">FAQs</a></li>
               <li><a href="mailto:anontechsupport@gmail.com?subject=Career%20Inquiry">Careers</a></li>
               <li><a href="#contact">Contact Us</a></li>
             </ul>
           </div>
-          <div className="footer-col">
+          <div>
+            <h4>Solutions</h4>
+            <ul>
+              <li><a href="#services">Hardware Sales</a></li>
+              <li><a href="#support-plans">Managed IT Plans</a></li>
+              <li><a href="#services">Cybersecurity</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Support</h4>
+            <ul>
+              <li><a href="mailto:anontechsupport@gmail.com">Support Email</a></li>
+              <li><a href="tel:+254740746138">+254 740 746 138</a></li>
+              <li><a href="#contact">Contact Support</a></li>
+            </ul>
+          </div>
+          <div>
             <h4>Legal</h4>
             <ul>
               <li><a href="#" onClick={openLegal('Terms of Service', 'terms')}>Terms</a></li>
@@ -72,26 +87,14 @@ const Footer = () => {
               }}>Cookie settings</a></li>
             </ul>
           </div>
-          <div className="footer-col">
-            <h4>Technical</h4>
-            <ul>
-              <li><a href="mailto:anontechsupport@gmail.com">Support Email</a></li>
-              <li><a href="#contact">Contact Support</a></li>
-            </ul>
-          </div>
-          <div className="footer-col">
-            <h4>Solutions</h4>
-            <ul>
-              <li><a href="#services">Hardware Sales</a></li>
-              <li><a href="#services">Managed IT</a></li>
-              <li><a href="#services">Cybersecurity</a></li>
-            </ul>
-          </div>
-
         </div>
 
         <div className="footer-bottom-bar">
           <p>&copy; {new Date().getFullYear()} AnonTech Solutions. All rights reserved.</p>
+          <div className="social-links-row">
+            <a href="https://www.facebook.com/profile.php?id=61590696872045" target="_blank" rel="noreferrer" aria-label="Facebook"><FaFacebookF /></a>
+            <a href="https://wa.me/254740746138" target="_blank" rel="noreferrer" aria-label="WhatsApp"><FaWhatsapp /></a>
+          </div>
         </div>
       </div>
 
