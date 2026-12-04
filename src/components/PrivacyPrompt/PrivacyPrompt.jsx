@@ -41,7 +41,11 @@ const disableAnalytics = () => {
   document.cookie.split('; ').forEach((cookie) => {
     const cookieName = cookie.split('=')[0];
     if (cookieName.startsWith('_ga')) {
-      document.cookie = `${cookieName}=; max-age=0; path=/; SameSite=Lax`;
+      const parts = window.location.hostname.split('.');
+      const domains = ['', ...parts.map((_, i) => `; domain=.${parts.slice(i).join('.')}`)];
+      domains.forEach((domain) => {
+        document.cookie = `${cookieName}=; max-age=0; path=/${domain}; SameSite=Lax`;
+      });
     }
   });
 };
@@ -72,18 +76,18 @@ const CookieConsent = () => {
   return (
     <aside className="privacy-prompt" role="dialog" aria-labelledby="privacy-prompt-title" aria-describedby="privacy-prompt-description">
       <div className="privacy-prompt-copy">
-        <h2 id="privacy-prompt-title">Your privacy matters</h2>
+        <h2 id="privacy-prompt-title">Cookies on this site</h2>
         <p id="privacy-prompt-description">
-          We use essential storage to remember your preferences. With your permission, Google Analytics
-          also uses cookies to help us understand site usage. You can accept or reject analytics cookies.
+          We use a cookie to remember your choice. With your permission, Google Analytics
+          also uses cookies to show us how the site is used.
         </p>
       </div>
       <div className="privacy-prompt-actions">
         <button type="button" className="privacy-button privacy-button-secondary" onClick={() => chooseConsent('rejected')}>
-          Reject all
+          Reject
         </button>
         <button type="button" className="privacy-button privacy-button-primary" onClick={() => chooseConsent('accepted')}>
-          Accept all
+          Accept
         </button>
       </div>
     </aside>

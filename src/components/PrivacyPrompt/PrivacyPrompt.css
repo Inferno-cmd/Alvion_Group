@@ -1,13 +1,13 @@
 .privacy-prompt {
   position: fixed;
   z-index: 11000;
-  right: 24px;
-  bottom: 24px;
+  left: 20px;
+  bottom: 20px;
   display: flex;
-  align-items: center;
-  gap: 24px;
-  width: min(720px, calc(100vw - 32px));
-  padding: 22px;
+  flex-direction: column;
+  gap: 14px;
+  width: min(360px, calc(100vw - 40px));
+  padding: 18px;
   border: 1px solid #dbe2ea;
   border-radius: 14px;
   background: #fff;
@@ -15,30 +15,25 @@
   box-shadow: 0 16px 48px rgba(13, 35, 77, 0.24);
 }
 
-.privacy-prompt-copy {
-  flex: 1;
-}
-
 .privacy-prompt-copy h2 {
   margin-bottom: 6px;
   color: #0d234d;
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 
 .privacy-prompt-copy p {
   color: #526174;
-  font-size: 0.9rem;
+  font-size: 0.82rem;
   line-height: 1.5;
 }
 
 .privacy-prompt-actions {
   display: flex;
-  flex-shrink: 0;
-  flex-direction: column-reverse;
   gap: 8px;
 }
 
 .privacy-button {
+  flex: 1;
   min-height: 40px;
   padding: 9px 14px;
   border: 1px solid #0d234d;
@@ -63,25 +58,5 @@
   border-color: #0b65e5;
   background: #0b65e5;
   color: #0d234d;
-}
-
-@media (max-width: 640px) {
-  .privacy-prompt {
-    right: 12px;
-    bottom: 12px;
-    width: calc(100vw - 24px);
-    align-items: stretch;
-    flex-direction: column;
-    gap: 14px;
-    padding: 18px;
-  }
-
-  .privacy-prompt-actions {
-    flex-direction: row;
-  }
-
-  .privacy-button {
-    flex: 1;
-  }
 }
 
