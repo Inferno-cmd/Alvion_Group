@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { FaChevronDown, FaCommentDots, FaTimes, FaWhatsapp } from 'react-icons/fa';
+import Assistant from './Assistant';
 import './CustomerCare.css';
 
 const whatsappLink = `https://wa.me/254740746138?text=${encodeURIComponent('Hello AnonTech, I need help with ')}`;
@@ -8,6 +9,7 @@ const tabs = ['Home', 'Messages', 'Help'];
 const CustomerCare = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [tab, setTab] = useState('Home');
+  const [messages, setMessages] = useState([]);
 
   useEffect(() => {
     const closeOnEscape = (event) => event.key === 'Escape' && setIsOpen(false);
@@ -47,8 +49,15 @@ const CustomerCare = () => {
             {tab === 'Home' && (
               <>
                 <div className="care-card">
-                  <h3>AI Assistant <em>Coming soon</em></h3>
-                  <p>Instant answers about our services. We are still planning it.</p>
+                  <h3>Quick answers</h3>
+                  <p>Instant answers about our services.</p>
+                  <button type="button" className="care-row care-ask" onClick={() => setTab('Messages')}>
+                    <span>
+                      <strong>Ask our bot</strong>
+                      <small>Automatic replies</small>
+                    </span>
+                    <b aria-hidden="true">›</b>
+                  </button>
                   {whatsappRow}
                 </div>
                 <div className="care-card">
@@ -59,14 +68,7 @@ const CustomerCare = () => {
               </>
             )}
 
-            {tab === 'Messages' && (
-              <div className="care-card">
-                <h3>Messages</h3>
-                <p>In-site messaging is not available yet. Reach us here instead.</p>
-                {whatsappRow}
-                {row('Send a message', 'Use our contact form', { href: '#contact' })}
-              </div>
-            )}
+            {tab === 'Messages' && <Assistant messages={messages} setMessages={setMessages} />}
 
             {tab === 'Help' && (
               <div className="care-card">

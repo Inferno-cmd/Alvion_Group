@@ -183,6 +183,98 @@
   font-size: 1.4rem;
 }
 
+.care .care-ask {
+  width: 100%;
+  border-top: 1px solid #e6edf6;
+  background: #fff;
+  text-align: left;
+}
+
+.care-chat {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+}
+
+.care-messages {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 8px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+.care-bubble {
+  max-width: 85%;
+  align-self: flex-start;
+  padding: 10px 13px;
+  border-radius: 14px;
+  background: #fff;
+  color: #233047;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.care-bubble.mine {
+  align-self: flex-end;
+  background: #0b65e5;
+  color: #fff;
+}
+
+.care-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.care .care-chips button {
+  padding: 6px 11px;
+  border: 1px solid #0b65e5;
+  border-radius: 20px;
+  background: #fff;
+  color: #0b65e5;
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+
+.care-form {
+  display: flex;
+  gap: 8px;
+}
+
+.care-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #d6e5f7;
+  border-radius: 10px;
+  font: inherit;
+  font-size: 16px;
+}
+
+.care .care-form button {
+  padding: 0 16px;
+  border-radius: 10px;
+  background: #0b65e5;
+  color: #fff;
+  font-weight: 700;
+}
+
+.care .care-form button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.care-note {
+  color: #586575;
+  font-size: 0.7rem;
+}
+
 @media (max-width: 600px) {
   .care-label {
     display: none;
