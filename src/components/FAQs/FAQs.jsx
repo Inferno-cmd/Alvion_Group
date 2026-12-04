@@ -27,31 +27,35 @@ const questions = [
   }
 ];
 
+const columns = [questions.slice(0, 3), questions.slice(3)];
+
 const FAQs = () => (
   <section className="faq-section" id="faqs">
-    <div className="faq-container">
-      <div className="faq-intro">
-        <header className="faq-header">
-          <span className="overline">// FAQs</span>
-          <h2>Questions? Let’s make it clear.</h2>
-        </header>
-        <aside className="faq-contact">
-          <h3>Still have a question?</h3>
-          <p>Tell us what you need help with and we’ll point you in the right direction.</p>
-          <a href="#contact">
-            Contact us
-          </a>
-        </aside>
-      </div>
-      <div className="faq-list">
-        {questions.map(({ question, answer }) => (
-          <details className="faq-item" key={question}>
-            <summary>{question}</summary>
-            <p>{answer}</p>
-          </details>
-        ))}
-      </div>
+    <header className="faq-header">
+      <span className="overline">// FAQs</span>
+      <h2>Questions? Let’s make it clear.</h2>
+    </header>
+
+    <div className="faq-columns">
+      {columns.map((column) => (
+        <div className="faq-list" key={column[0].question}>
+          {column.map(({ question, answer }) => (
+            <details className="faq-item" name="faq" key={question}>
+              <summary>{question}</summary>
+              <p>{answer}</p>
+            </details>
+          ))}
+        </div>
+      ))}
     </div>
+
+    <aside className="faq-contact">
+      <div>
+        <h3>Still have a question?</h3>
+        <p>Tell us what you need help with and we’ll point you in the right direction.</p>
+      </div>
+      <a href="#contact">Contact us</a>
+    </aside>
   </section>
 );
 

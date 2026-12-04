@@ -23,24 +23,25 @@ const Partners = () => {
 
   return (
     <section className="partners-section">
-      <div className="partners-container">
-        <div className="partners-intro">
-          <h4 className="partners-overline">// BRANDS & TECHNOLOGIES</h4>
-          <h2 className="partners-title">Brands We Can Work With</h2>
-          <p className="partners-text">
-            We can help you choose from products and technologies by these manufacturers,
-            based on your requirements, compatibility, and availability.
-          </p>
-        </div>
+      <div className="partners-intro">
+        <h4 className="partners-overline">// BRANDS & TECHNOLOGIES</h4>
+        <h2 className="partners-title">Brands We Can Work With</h2>
+        <p className="partners-text">
+          We can help you choose from products and technologies by these manufacturers,
+          based on your requirements, compatibility, and availability.
+        </p>
+      </div>
 
-        <div className="logo-grid">
-          {partners.map((partner, index) => (
-            <div key={index} className="logo-item">
-              <img 
-                src={partner.img} 
-                alt={`${partner.name} logo`} 
-              />
-            </div>
+      <div className="brand-marquee">
+        <div className="brand-track">
+          {[false, true].map((isCopy) => (
+            <ul className="brand-list" aria-hidden={isCopy || undefined} key={String(isCopy)}>
+              {partners.map((partner) => (
+                <li className="brand-chip" key={partner.name}>
+                  <img src={partner.img} alt={isCopy ? '' : `${partner.name} logo`} />
+                </li>
+              ))}
+            </ul>
           ))}
         </div>
       </div>

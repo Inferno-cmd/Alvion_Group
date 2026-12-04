@@ -13,9 +13,9 @@ const Contact = () => {
   return (
     <section className="contact-section" id="contact">
       <div className="nx-container">
-        <div className="contact-grid">
+        <div className="contact-card">
           
-          <div className="contact-info-panel">
+          <div className="contact-aside">
             <span className="overline">// CONTACT US</span>
             <h2 className="contact-title">Ready to Upgrade Your Technology?</h2>
             <p className="contact-subtext">
@@ -56,7 +56,7 @@ const Contact = () => {
             </div>
           </div>
 
-          <div className="contact-form-panel">
+          <div className="contact-main">
             <form ref={formRef} onSubmit={handleSubmit} className="nx-form">
               <div className="form-group">
                 <label htmlFor="name">Full Name</label>

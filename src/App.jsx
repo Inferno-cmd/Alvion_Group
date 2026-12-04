@@ -6,7 +6,6 @@ import Social from './components/Social/social'
 import Servicesoffering from './components/Servicesoffering/services'
 import SupportPlans from './components/SupportPlans/SupportPlans'
 import FAQs from './components/FAQs/FAQs'
-import Testimonial from './components/Testimonial/Testimonial'
 import Partners from './components/Partners/Partners'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
@@ -23,7 +22,6 @@ const App = () => {
       <Social/>
       <Servicesoffering/>
       <SupportPlans/>
-      <Testimonial/>
       <Partners/>
       <FAQs/>
       <Contact/>

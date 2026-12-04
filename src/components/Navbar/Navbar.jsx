@@ -50,7 +50,6 @@ const Navbar = () => {
           <li><a href="#solutions" onClick={closeMenu}>Solutions</a></li>
           <li><a href="#about" onClick={closeMenu}>About</a></li>
           <li><a href="#services" onClick={closeMenu}>Services</a></li>
-          <li><a href="#testimonial" onClick={closeMenu}>Testimonials</a></li>
           <li className="nx-cta-li">
             <a href="#contact" onClick={closeMenu} className="nx-btn">Contact Us</a>
           </li>
